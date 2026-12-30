@@ -1,0 +1,17 @@
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\bin\Debug\net11.0\EduHub.Ch02.exe
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\bin\Debug\net11.0\EduHub.Ch02.deps.json
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\bin\Debug\net11.0\EduHub.Ch02.runtimeconfig.json
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\bin\Debug\net11.0\EduHub.Ch02.runtimeconfig.dev.json
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\bin\Debug\net11.0\EduHub.Ch02.dll
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\bin\Debug\net11.0\EduHub.Ch02.pdb
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\obj\Debug\net11.0\EduHub.Ch02.GeneratedMSBuildEditorConfig.editorconfig
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\obj\Debug\net11.0\EduHub.Ch02.AssemblyInfoInputs.cache
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\obj\Debug\net11.0\EduHub.Ch02.AssemblyInfo.cs
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\obj\Debug\net11.0\EduHub.Ch02.csproj.CoreCompileInputs.cache
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\obj\Debug\net11.0\EduHub.Ch02.sourcelink.json
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\obj\Debug\net11.0\EduHub.Ch02.dll
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\obj\Debug\net11.0\refint\EduHub.Ch02.dll
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\obj\Debug\net11.0\EduHub.Ch02.pdb
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\obj\Debug\net11.0\EduHub.Ch02.genruntimeconfig.cache
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\obj\Debug\net11.0\ref\EduHub.Ch02.dll
+D:\PTPMHDT\phu10a220212011-ship-it\IN421106-PhatTrienPhanMemHuongDoiTuong\EduHub.Ch02\obj\Debug\net11.0\EduHub.C.11B41C28.Up2Date
