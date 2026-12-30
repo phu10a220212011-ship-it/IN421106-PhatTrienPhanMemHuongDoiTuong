@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EduHub.Ch02.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1184ee4c6487c759d40ea51fa031c7bba304db3c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+98740dc8221e1e228fae10b22d2207c1476c58fa")]
 [assembly: System.Reflection.AssemblyProductAttribute("EduHub.Ch02.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EduHub.Ch02.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
